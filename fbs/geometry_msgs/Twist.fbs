@@ -1,0 +1,8 @@
+include "geometry_msgs/Vector3.fbs";
+
+table Twist {
+  linear:Vector3;
+  angular:Vector3;
+}
+
+root_type Twist;

@@ -1,0 +1,8 @@
+include "geometry_msgs/Twist.fbs";
+
+table TwistWithCovariance {
+  twist:Twist;
+  covariance:[double];
+}
+
+root_type TwistWithCovariance;

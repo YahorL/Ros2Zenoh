@@ -1,0 +1,9 @@
+include "geometry_msgs/Point.fbs";
+include "geometry_msgs/Quaternion.fbs";
+
+table Pose {
+  position:Point;
+  orientation:Quaternion;
+}
+
+root_type Pose;

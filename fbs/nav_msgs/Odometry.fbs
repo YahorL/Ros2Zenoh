@@ -1,0 +1,12 @@
+include "geometry_msgs/PoseWithCovariance.fbs";
+include "geometry_msgs/TwistWithCovariance.fbs";
+include "std_msgs/Header.fbs";
+
+table Odometry {
+  header:Header;
+  child_frame_id:[ubyte:64];
+  pose:PoseWithCovariance;
+  twist:TwistWithCovariance;
+}
+
+root_type Odometry;
