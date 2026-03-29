@@ -2,7 +2,7 @@ include "builtin_interfaces/Time.fbs";
 
 table Header {
   stamp:Time;
-  frame_id:[ubyte:64];
+  frame_id:[ubyte];
 }
 
 root_type Header;

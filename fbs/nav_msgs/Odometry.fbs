@@ -4,7 +4,7 @@ include "std_msgs/Header.fbs";
 
 table Odometry {
   header:Header;
-  child_frame_id:[ubyte:64];
+  child_frame_id:[ubyte];
   pose:PoseWithCovariance;
   twist:TwistWithCovariance;
 }
