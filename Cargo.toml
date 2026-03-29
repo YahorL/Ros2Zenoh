@@ -1,0 +1,11 @@
+[package]
+name = "ros2zenoh"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+r2r = "0.9"
+zenoh = "1.0"
+flatbuffers = "24"
+tokio = { version = "1", features = ["rt-multi-thread", "macros"] }
+futures = "0.3"
