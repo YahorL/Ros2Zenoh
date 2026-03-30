@@ -1,0 +1,15 @@
+include "geometry_msgs/Quaternion.fbs";
+include "geometry_msgs/Vector3.fbs";
+include "std_msgs/Header.fbs";
+
+table Imu {
+  header:Header;
+  orientation:Quaternion;
+  orientation_covariance:[double];
+  angular_velocity:Vector3;
+  angular_velocity_covariance:[double];
+  linear_acceleration:Vector3;
+  linear_acceleration_covariance:[double];
+}
+
+root_type Imu;

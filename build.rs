@@ -21,6 +21,7 @@ fn main() {
         "fbs/geometry_msgs/Twist.fbs",
         "fbs/geometry_msgs/TwistWithCovariance.fbs",
         "fbs/nav_msgs/Odometry.fbs",
+        "fbs/sensor_msgs/Imu.fbs",
     ];
 
     let status = Command::new(&flatc)
@@ -45,6 +46,7 @@ fn main() {
         "Pose", "PoseWithCovariance",
         "Twist", "TwistWithCovariance",
         "Odometry",
+        "Imu",
     ];
 
     let mut mods = String::new();

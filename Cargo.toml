@@ -2,6 +2,19 @@
 name = "ros2zenoh"
 version = "0.1.0"
 edition = "2021"
+default-run = "ros2zenoh"
+
+[lib]
+name = "ros2zenoh"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ros2zenoh"
+path = "src/main.rs"
+
+[[bin]]
+name = "z_check"
+path = "src/bin/z_check.rs"
 
 [dependencies]
 r2r = "0.9"

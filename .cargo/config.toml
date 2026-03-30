@@ -1,0 +1,8 @@
+[target.aarch64-unknown-linux-gnu]
+linker = "aarch64-linux-gnu-gcc"
+rustflags = [
+  "-C", "link-arg=--sysroot=/home/yahorl/navq-sysroot",
+  "-L", "/home/yahorl/navq-sysroot/opt/ros/jazzy/lib",
+  "-L", "/home/yahorl/navq-sysroot/usr/lib/aarch64-linux-gnu",
+  "-L", "/home/yahorl/navq-sysroot/lib/aarch64-linux-gnu",
+]
