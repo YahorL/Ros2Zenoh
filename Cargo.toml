@@ -22,3 +22,6 @@ zenoh = "1.0"
 flatbuffers = "24"
 tokio = { version = "1", features = ["rt-multi-thread", "macros"] }
 futures = "0.3"
+
+[dev-dependencies]
+flatbuffers = "24"
